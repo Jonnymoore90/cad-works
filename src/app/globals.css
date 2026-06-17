@@ -24,3 +24,99 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.hero-surface {
+  position: relative;
+  background: radial-gradient(120% 120% at 20% 20%, rgba(111, 199, 255, 0.3) 0%, rgba(23, 15, 63, 0) 55%),
+    radial-gradient(140% 140% at 100% 0%, rgba(255, 171, 255, 0.28) 0%, rgba(60, 15, 88, 0) 60%),
+    linear-gradient(135deg, #090c1f 0%, #1b0d3c 50%, #2a0f4c 100%);
+  overflow: hidden;
+}
+
+.hero-surface::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url('/assets/hero-art.svg');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.55;
+  mix-blend-mode: screen;
+  pointer-events: none;
+  transition: opacity 300ms ease;
+}
+
+.hero-surface::after {
+  content: "";
+  position: absolute;
+  inset: -20%;
+  background: radial-gradient(60% 60% at 50% 50%, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0) 60%);
+  pointer-events: none;
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .hero-surface::before {
+    background-size: 180% auto;
+    opacity: 0.4;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-surface::before {
+    transition: none;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.motion-fade-up {
+  opacity: 0;
+  animation: fadeUp 600ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.motion-fade-scale {
+  opacity: 0;
+  animation: fadeInScale 520ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.motion-delay-100 {
+  animation-delay: 100ms;
+}
+
+.motion-delay-200 {
+  animation-delay: 200ms;
+}
+
+.motion-delay-300 {
+  animation-delay: 300ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-fade-up,
+  .motion-fade-scale {
+    animation: none !important;
+    opacity: 1;
+    transform: none;
+  }
+}

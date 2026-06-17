@@ -1,0 +1,24 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" rx="14" fill="#0d0c1f" />
+  <path d="M8 21L32 10L56 21V43L32 54L8 43V21Z" fill="url(#markGradient)" />
+  <path d="M32 54V33L8 21V43L32 54Z" fill="#182969" opacity="0.6" />
+  <path d="M32 54V33L56 21V43L32 54Z" fill="#5220A9" opacity="0.6" />
+  <path d="M18 24L44 36" stroke="url(#beamGradient)" stroke-width="5" stroke-linecap="round" />
+  <circle cx="20.5" cy="25" r="5.5" fill="#FFFFFF" opacity="0.9" />
+  <defs>
+    <linearGradient id="markGradient" x1="10" y1="12" x2="54" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4cf2ff" />
+      <stop offset="0.5" stop-color="#3d7bff" />
+      <stop offset="1" stop-color="#8a2bff" />
+    </linearGradient>
+    <linearGradient id="beamGradient" x1="18" y1="24" x2="44" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffe585" />
+      <stop offset="1" stop-color="#ff6cd7" />
+    </linearGradient>
+  </defs>
+</svg>
+
+
+
+
+

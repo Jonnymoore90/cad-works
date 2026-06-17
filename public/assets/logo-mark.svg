@@ -1,0 +1,35 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="markGradient" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4cf2ff" />
+      <stop offset="0.5" stop-color="#4589ff" />
+      <stop offset="1" stop-color="#8a2bff" />
+    </linearGradient>
+    <linearGradient id="beamGradient" x1="32" y1="20" x2="104" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffde96" />
+      <stop offset="1" stop-color="#ff6bd6" />
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="shadow" />
+      <feOffset dy="6" in="shadow" result="shadowOffset" />
+      <feMerge>
+        <feMergeNode in="shadowOffset" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="128" height="128" rx="28" fill="#0d0c1f" />
+  <g filter="url(#softShadow)">
+    <path d="M24 44L64 24L104 44V84L64 104L24 84V44Z" fill="url(#markGradient)" />
+    <path d="M64 104V64L24 44V84L64 104Z" fill="#1f2a7f" opacity="0.6" />
+    <path d="M64 104V64L104 44V84L64 104Z" fill="#5a21b7" opacity="0.6" />
+    <path d="M42 52L86 72" stroke="url(#beamGradient)" stroke-width="10" stroke-linecap="round" />
+    <circle cx="46" cy="54" r="11" fill="#ffffff" opacity="0.85" />
+  </g>
+</svg>
+
+
+
+
+
